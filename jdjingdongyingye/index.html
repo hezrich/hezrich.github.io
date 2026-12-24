@@ -1,0 +1,934 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jd京东影业传媒_影视内容制作_品牌影像服务</title>
+<meta name="description" content="jd京东影业传媒专注品牌影视内容制作与传播，提供宣传片、短视频、品牌纪录片、活动影像与数字内容分发服务，为品牌打造可信的视觉表达。">
+<meta name="keywords" content="jd京东影业传媒,影视内容制作,品牌影像服务,宣传片制作,短视频制作">
+<meta name="author" content="jd京东影业传媒">
+<meta property="og:title" content="jd京东影业传媒_影视内容制作_品牌影像服务">
+<meta property="og:description" content="jd京东影业传媒专注品牌影视内容制作与传播，提供宣传片、短视频、品牌纪录片、活动影像与数字内容分发服务。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#d8402f;
+  --brand-dark:#a82b1e;
+  --brand-soft:#fdeeea;
+  --ink:#1c2229;
+  --ink-2:#4a5560;
+  --line:#e2e7ec;
+  --bg:#f7f9fb;
+  --card:#ffffff;
+  --accent:#1f5f8b;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(28,34,41,.08);
+  --shadow-lg:0 16px 44px rgba(28,34,41,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+
+/* ---------- Header ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;letter-spacing:.02em;color:var(--brand);font-size:1.12rem}
+.logo .mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-dark));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+}
+nav.main ul{display:flex;gap:1.4rem;align-items:center}
+nav.main a{padding:.35rem 0;color:var(--ink-2);font-weight:500;position:relative;transition:color .2s}
+nav.main a::after{
+  content:"";position:absolute;left:0;bottom:-3px;width:0;height:2px;
+  background:var(--brand);transition:width .25s;
+}
+nav.main a:hover,nav.main a:focus{color:var(--brand)}
+nav.main a:hover::after{width:100%}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.btn{
+  border:1px solid transparent;border-radius:999px;padding:.55rem 1.15rem;
+  font-weight:600;font-size:.92rem;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 10px 22px rgba(216,64,47,.28)}
+.btn-ghost{border-color:var(--line);color:var(--ink);background:#fff}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.menu-toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;transition:transform .25s,opacity .25s}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#182029 0%,#223041 45%,#2c3f53 100%);
+  color:#fff;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(216,64,47,.42),transparent 55%);
+}
+.hero-inner{
+  position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+  align-items:center;padding:clamp(2.6rem,6vw,4.6rem) 0;
+}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:#ffd9d2;background:rgba(216,64,47,.22);border:1px solid rgba(255,195,185,.4);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.9rem,3.6vw,3rem);line-height:1.25;margin:.2rem 0 1rem;letter-spacing:.01em}
+.hero p{color:#cfd8e2;max-width:52ch;margin:0 0 1.6rem;font-size:1rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats div span{font-size:.82rem;color:#9fb0c2}
+.hero-visual{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.14);position:relative;
+}
+.hero-visual img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-tag{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(16,22,28,.72);
+  border:1px solid rgba(255,255,255,.18);color:#fff;font-size:.8rem;
+  padding:.4rem .8rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+
+/* ---------- Section base ---------- */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.sec-head{max-width:62ch;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.45rem,2.4vw,2rem);margin:.1rem 0 .6rem;line-height:1.35}
+.sec-head p{color:var(--ink-2);margin:0}
+.kicker{font-size:.78rem;letter-spacing:.16em;color:var(--brand);font-weight:700;text-transform:uppercase}
+
+/* ---------- Filter chips ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.87rem;color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+
+/* ---------- Grid cards ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#d8dee5}
+.card-media{position:relative;overflow:hidden;background:#eef2f6}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(28,34,41,.8);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line)}
+.meta{font-size:.78rem;color:#7d8894}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .72rem;font-size:.8rem;color:var(--ink-2);display:inline-flex;
+  align-items:center;gap:.3rem;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:var(--brand-soft);border-color:#f3beb6;color:var(--brand-dark);font-weight:600}
+.icon-btn.saved{background:#e9f3fb;border-color:#bfdcf0;color:var(--accent);font-weight:600}
+
+/* ---------- Search ---------- */
+.search-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.search-bar input{
+  flex:1 1 220px;min-width:0;padding:.65rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.92rem;
+}
+.search-bar input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(216,64,47,.14)}
+.result-note{font-size:.86rem;color:var(--ink-2);margin-bottom:1rem}
+.empty{padding:2.2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+/* ---------- Process ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem;
+  position:relative;transition:border-color .25s,transform .25s;
+}
+.step:hover{border-color:#f3beb6;transform:translateY(-4px)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.6rem;font-weight:800;color:var(--brand-soft);
+  position:absolute;top:.7rem;right:1rem;line-height:1;
+}
+.step h3{margin:.1rem 0 .5rem;font-size:1.02rem}
+.step p{margin:0;color:var(--ink-2);font-size:.9rem}
+
+/* ---------- Split feature ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split .text h2{font-size:clamp(1.4rem,2.2vw,1.9rem);margin:.2rem 0 .8rem}
+.list-check li{
+  position:relative;padding-left:1.6rem;margin-bottom:.6rem;color:var(--ink-2);font-size:.94rem;
+}
+.list-check li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* ---------- Numbers band ---------- */
+.band{background:linear-gradient(120deg,#1f5f8b,#2a7fb4);color:#fff}
+.band .wrap{padding:clamp(2.2rem,4vw,3.2rem) 0}
+.num-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1.4rem;text-align:center}
+.num-grid strong{display:block;font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.2}
+.num-grid span{font-size:.86rem;color:#d5e8f5}
+
+/* ---------- Voices ---------- */
+.voice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.3rem}
+.voice{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  display:flex;flex-direction:column;gap:.8rem;
+}
+.voice p{margin:0;color:var(--ink-2);font-size:.92rem}
+.voice .who{display:flex;align-items:center;gap:.7rem;margin-top:auto}
+.voice .who img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.voice .who b{display:block;font-size:.9rem}
+.voice .who small{color:#7d8894}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:840px;margin-inline:auto;display:flex;flex-direction:column;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-weight:600;color:var(--ink);font-size:.98rem;
+}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;transition:transform .25s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.92rem}
+.faq-a p{padding:0 1.15rem 1.1rem;margin:0}
+.faq-item.open .faq-a{max-height:320px}
+
+/* ---------- Contact / CTA ---------- */
+.cta{
+  background:#fff;border:1px solid var(--line);border-radius:20px;
+  padding:clamp(1.8rem,4vw,2.8rem);box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.cta h2{margin:.1rem 0 .7rem;font-size:clamp(1.4rem,2.4vw,1.95rem)}
+.cta p{color:var(--ink-2);margin:0 0 1.2rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.contact-list li{padding:.5rem 0;border-bottom:1px dashed var(--line);font-size:.92rem;color:var(--ink-2)}
+.contact-list li b{color:var(--ink)}
+
+/* ---------- Footer ---------- */
+footer.site{background:#161d25;color:#aebbc8;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer li{margin-bottom:.45rem;font-size:.88rem}
+footer a:hover{color:#ffb3a8}
+.foot-brand p{font-size:.88rem;color:#93a2b1;max-width:34ch}
+.foot-brand .logo{color:#fff;margin-bottom:.8rem}
+.copyright{border-top:1px solid #263139;margin-top:2rem;padding-top:1rem;font-size:.8rem;color:#7c8b99;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* ---------- Toast & back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:110;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow);
+  }
+  nav.main.open{max-height:340px}
+  nav.main ul{flex-direction:column;align-items:flex-start;gap:0;padding:.6rem 4vw 1.1rem}
+  nav.main li{width:100%;border-bottom:1px solid var(--line)}
+  nav.main a{display:block;padding:.75rem 0}
+  .nav-actions .btn-ghost{display:none}
+  .hero-stats{gap:1.2rem}
+  .split{grid-template-columns:1fr}
+  .split img{order:-1}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a href="#top" class="logo" aria-label="jd京东影业传媒 首页">
+      <span class="mark" aria-hidden="true">JD</span>
+      <span>jd京东影业传媒</span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">内容服务</a></li>
+        <li><a href="#works">精选案例</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#voices">客户口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#works">看案例</a>
+      <a class="btn btn-primary" href="#contact">预约定制</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow">品牌影视内容厂牌</span>
+        <h1 id="heroTitle">jd京东影业传媒：为品牌造一部值得被反复观看的影像</h1>
+        <p>从策略洞察到成片交付，jd京东影业传媒以电影级制作标准与电商级传播效率，承接品牌宣传片、系列短片、品牌纪录片、产品视觉与活动影像，让内容在货架、社交与屏幕之间持续产生回响。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#contact">获取制作方案</a>
+          <a class="btn btn-ghost" href="#works">浏览精选案例</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong><span>年度交付项目</span></div>
+          <div><strong>18</strong><span>垂直行业覆盖</span></div>
+          <div><strong>96%</strong><span>客户复购与续约</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1100&q=70" alt="jd京东影业传媒摄制团队在棚内调试电影摄影机与灯光" loading="eager" width="1100" height="825">
+        <figcaption class="hero-tag">影棚实拍 · 电影级灯光与色彩管理</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Content Services</span>
+        <h2 id="servTitle">影视内容制作服务矩阵</h2>
+        <p>jd京东影业传媒把一次拍摄拆解为可复用的内容资产：同一套视觉语言，可以在主片、切片、详情页与户外屏上延展，帮助品牌降低重复沟通成本。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="按内容类型筛选服务">
+        <button class="chip active" data-filter="all">全部服务</button>
+        <button class="chip" data-filter="brand">品牌片</button>
+        <button class="chip" data-filter="short">短视频</button>
+        <button class="chip" data-filter="doc">纪录片</button>
+        <button class="chip" data-filter="live">活动影像</button>
+      </div>
+
+      <div class="grid" id="serviceGrid">
+        <article class="card" data-cat="brand">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=70" alt="品牌宣传片拍摄现场的轨道镜头与监视器画面" loading="lazy" width="800" height="500">
+            <span class="badge">品牌片</span>
+          </div>
+          <div class="card-body">
+            <h3>品牌形象宣传片</h3>
+            <p>以品牌主张为主线，串联创始人视角、产品价值与用户故事，形成可在展会、招商与官网长期使用的主力影像。</p>
+            <div class="card-foot">
+              <span class="meta">周期 4–6 周</span>
+              <button class="icon-btn like-btn" data-count="128">♡ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="short">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="竖屏短视频拍摄中演员在产品陈列区完成动作表演" loading="lazy" width="800" height="500">
+            <span class="badge">短视频</span>
+          </div>
+          <div class="card-body">
+            <h3>社交短视频与切片</h3>
+            <p>围绕单品卖点与使用场景设计多版本脚本，一次拍摄输出竖屏、横屏与方形素材，适配社交平台与站内投放节奏。</p>
+            <div class="card-foot">
+              <span class="meta">周期 2–3 周</span>
+              <button class="icon-btn like-btn" data-count="96">♡ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="纪录片摄制组在自然光下跟拍受访者的工作场景" loading="lazy" width="800" height="500">
+            <span class="badge">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>品牌纪录片</h3>
+            <p>用长期跟拍与真实访谈记录供应链、工艺与人物，把难以言说的品质积累转成可被感知的叙事。</p>
+            <div class="card-foot">
+              <span class="meta">周期 8–12 周</span>
+              <button class="icon-btn like-btn" data-count="74">♡ <span>74</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="live">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=800&q=70" alt="活动影像团队在现场搭建导播台并进行多机位拍摄" loading="lazy" width="800" height="500">
+            <span class="badge">活动影像</span>
+          </div>
+          <div class="card-body">
+            <h3>发布会与活动影像</h3>
+            <p>多机位同步记录、当日快剪与长期回顾精编三种交付并行，让一场活动在传播窗口期持续释放内容价值。</p>
+            <div class="card-foot">
+              <span class="meta">周期 1–3 天</span>
+              <button class="icon-btn like-btn" data-count="63">♡ <span>63</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=70" alt="产品视觉棚拍中灯光师调整柔光箱角度" loading="lazy" width="800" height="500">
+            <span class="badge">产品视觉</span>
+          </div>
+          <div class="card-body">
+            <h3>产品视觉与包装影像</h3>
+            <p>结合材质表现与功能演示，输出可用于详情页、开机动画与终端屏幕的高精度视觉素材。</p>
+            <div class="card-foot">
+              <span class="meta">周期 2–4 周</span>
+              <button class="icon-btn like-btn" data-count="88">♡ <span>88</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="short">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1601506521937-0121a7fc2a6b?auto=format&fit=crop&w=800&q=70" alt="剪辑师在调色台前为品牌短片处理画面色彩" loading="lazy" width="800" height="500">
+            <span class="badge">后期包装</span>
+          </div>
+          <div class="card-body">
+            <h3>后期剪辑与视觉包装</h3>
+            <p>从粗剪结构到调色、字幕、动效与音效设计，统一品牌视觉规范，确保不同渠道观看体验一致。</p>
+            <div class="card-foot">
+              <span class="meta">周期 1–2 周</span>
+              <button class="icon-btn like-btn" data-count="57">♡ <span>57</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-label="数据概览">
+    <div class="wrap">
+      <div class="num-grid">
+        <div><strong>12</strong><span>年影像制作经验</span></div>
+        <div><strong>4K</strong><span>主力拍摄与调色规格</span></div>
+        <div><strong>24h</strong><span>项目需求响应时间</span></div>
+        <div><strong>1500+</strong><span>累计交付成片数量</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="workTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Selected Works</span>
+        <h2 id="workTitle">近期作品与项目动态</h2>
+        <p>以下项目按内容方向归类，支持关键词检索与标签筛选，帮助正在筹备拍摄的品牌快速定位可参考的视觉路线。</p>
+      </div>
+
+      <div class="search-bar">
+        <label for="workSearch" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索作品关键词</label>
+        <input id="workSearch" type="search" placeholder="输入关键词，例如：家电、纪录片、年度短片">
+        <button class="btn btn-ghost" id="clearSearch" type="button">清除筛选</button>
+      </div>
+
+      <div class="chips" role="group" aria-label="按标签筛选作品">
+        <button class="chip active" data-wfilter="all">全部</button>
+        <button class="chip" data-wfilter="家电">家电</button>
+        <button class="chip" data-wfilter="服饰">服饰</button>
+        <button class="chip" data-wfilter="食品">食品</button>
+        <button class="chip" data-wfilter="科技">科技</button>
+        <button class="chip" data-wfilter="纪录片">纪录片</button>
+      </div>
+
+      <p class="result-note" id="resultNote">共 6 个项目</p>
+
+      <div class="grid" id="workGrid">
+        <article class="card" data-tags="家电 品牌片 科技">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=800&q=70" alt="家电品牌宣传片中厨房场景的产品使用镜头" loading="lazy" width="800" height="500">
+            <span class="badge">家电</span>
+          </div>
+          <div class="card-body">
+            <h3>四季家电 · 年度品牌短片</h3>
+            <p>以家庭一日为时间线，把洗衣、烹饪与清洁三个场景串成连续叙事，成片在品牌年度大会首发并延伸出十二支切片。</p>
+            <div class="card-foot">
+              <span class="meta">4K 调色 · 12 支切片</span>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="服饰 短视频">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=70" alt="服饰品牌时尚短片拍摄中模特在门店陈列区行走" loading="lazy" width="800" height="500">
+            <span class="badge">服饰</span>
+          </div>
+          <div class="card-body">
+            <h3>城市服饰 · 四季上新短片</h3>
+            <p>围绕面料与剪裁设计视觉节奏，采用自然光与城市街景混合拍摄，单季上新素材同时服务线上与门店屏幕。</p>
+            <div class="card-foot">
+              <span class="meta">竖屏成套 · 三季连拍</span>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="食品 纪录片">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70" alt="食品品牌纪录片中师傅在操作台处理原料的近景" loading="lazy" width="800" height="500">
+            <span class="badge">食品</span>
+          </div>
+          <div class="card-body">
+            <h3>谷作食品 · 工艺纪录片</h3>
+            <p>历时十周跟拍原料产线与老师傅手工工序，以访谈与细节特写交替推进，回应消费者对品质溯源的关注。</p>
+            <div class="card-foot">
+              <span class="meta">长片 + 精剪版</span>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="科技 品牌片">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="科技品牌发布会影像中的电路板与产品特写画面" loading="lazy" width="800" height="500">
+            <span class="badge">科技</span>
+          </div>
+          <div class="card-body">
+            <h3>智造科技 · 发布会长片</h3>
+            <p>以产品迭代为叙事轴，用微观镜头呈现结构与工艺，配合现场大屏比例进行画幅预留，保证发布会呈现效果。</p>
+            <div class="card-foot">
+              <span class="meta">大屏比例 · 现场同步</span>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="家电 短视频 科技">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1550009158-9ebf69173e03?auto=format&fit=crop&w=800&q=70" alt="智能家电短视频拍摄中手持设备的操作演示" loading="lazy" width="800" height="500">
+            <span class="badge">科技</span>
+          </div>
+          <div class="card-body">
+            <h3>智能家居 · 功能演示系列</h3>
+            <p>针对三个核心功能拆解使用痛点，用对比与实操画面降低理解门槛，素材可直接嵌入详情页与客服素材库。</p>
+            <div class="card-foot">
+              <span class="meta">功能拆解 · 货架适配</span>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="食品 纪录片">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="餐饮品牌纪录片中摆放整齐的食材与出品画面" loading="lazy" width="800" height="500">
+            <span class="badge">食品</span>
+          </div>
+          <div class="card-body">
+            <h3>街角餐饮 · 品牌故事片</h3>
+            <p>记录一家门店从清晨备料到夜间收档的完整节奏，以克制镜头语言呈现日常感，成为品牌社媒长期置顶内容。</p>
+            <div class="card-foot">
+              <span class="meta">真人纪实 · 一店一片</span>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyState">没有找到匹配的作品，请更换关键词或清除筛选条件。</p>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="procTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">How We Work</span>
+        <h2 id="procTitle">从需求到成片的四步协作</h2>
+        <p>jd京东影业传媒以明确的节点与可验证的交付物推进每一个项目，让品牌方在拍摄前就知道最终画面是什么样。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>策略与方向</h3>
+          <p>梳理品牌定位、传播渠道与目标人群，明确片长、画幅与信息优先级，输出创意方向与拍摄可行性评估。</p>
+        </div>
+        <div class="step">
+          <h3>脚本与分镜</h3>
+          <p>完成文字脚本、分镜草图与镜头清单，确定场景、演员、道具与拍摄天数，提前锁定制片预算与风险项。</p>
+        </div>
+        <div class="step">
+          <h3>拍摄执行</h3>
+          <p>导演、摄影、灯光、美术与制片分组协同，现场执行双备份素材记录，重要镜头一次拍足多版本备用。</p>
+        </div>
+        <div class="step">
+          <h3>后期与交付</h3>
+          <p>粗剪确认结构、精剪打磨节奏，完成调色、字幕与声音设计，按平台规范输出多版本成片与素材包。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="whyTitle">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=70" alt="jd京东影业传媒项目团队在会议室讨论拍摄方案与分镜" loading="lazy" width="1000" height="667">
+      </figure>
+      <div class="text">
+        <span class="kicker">Why JD Studio</span>
+        <h2 id="whyTitle">为什么品牌选择 jd京东影业传媒</h2>
+        <p style="color:var(--ink-2)">影视内容的价值不只在首播当天，更在于它能否在半年后仍被反复调用。我们把可复用性写进制作流程，从脚本阶段就考虑多版本拆分与渠道适配。</p>
+        <ul class="list-check">
+          <li>自有导演与摄影团队，关键岗位不外包，画面风格稳定可控。</li>
+          <li>制片流程透明，节点交付物清晰，进度与预算可随时查看。</li>
+          <li>同一项目输出主片、切片与静帧，减少二次拍摄成本。</li>
+          <li>后期保留工程文件与调色工程，后续修改可延续原有质感。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Client Voices</span>
+        <h2 id="voiceTitle">合作品牌的声音</h2>
+        <p>来自消费电子、家居、食品与服饰领域品牌方的真实反馈，集中在沟通效率、画面质感与交付节奏三个方面。</p>
+      </div>
+      <div class="voice-grid">
+        <article class="voice">
+          <p>“从第一次提案到成片交付只用了五周，最意外的是素材拆分得很完整，我们后续半年的内容排期都靠这一批片子撑起来了。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=70" alt="家居品牌市场负责人林女士的头像" loading="lazy" width="120" height="120">
+            <div><b>林女士</b><small>家居品牌 · 市场负责人</small></div>
+          </div>
+        </article>
+        <article class="voice">
+          <p>“纪录片项目跟拍到了驻场老师傅，那种真实感是摆拍做不出来的。成片上线后评论区讨论最多的就是工艺细节那几分钟。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=70" alt="食品品牌品牌总监陈先生的头像" loading="lazy" width="120" height="120">
+            <div><b>陈先生</b><small>食品品牌 · 品牌总监</small></div>
+          </div>
+        </article>
+        <article class="voice">
+          <p>“发布会大屏比例提前预留这件事很关键，现场播放没有裁切也没有黑边，后续我们复盘时也直接复用这套流程。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=120&q=70" alt="科技公司品牌传播经理周先生的头像" loading="lazy" width="120" height="120">
+            <div><b>周先生</b><small>科技公司 · 品牌传播经理</small></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-inline:auto">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于拍摄周期、预算构成与素材交付的常见疑问，点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一部品牌宣传片通常需要多长时间？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通常为四到六周：策略与脚本约一周，筹备与分镜一周，集中拍摄两到三天，后期剪辑调色约两周。如遇跨城市拍摄或需要大量三维视觉包装，周期会相应延长，项目启动阶段会给出明确的节点表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">能否同时交付横屏、竖屏等多个版本？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。jd京东影业传媒在分镜阶段就会为多画幅预留构图空间，拍摄时同步记录可裁切画面，后期按平台规范输出不同时长与比例版本，避免二次补拍增加成本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">拍摄素材和工程文件会一并交付吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>项目结项时会按约定交付成片文件、字幕文件与精选静帧；如品牌方需要原始素材或后期工程文件，可在合同中提前约定，我们会在交付节点一并整理移交。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">预算有限时可以只做视频剪辑和包装吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>当然可以。对于已有拍摄素材的品牌，我们提供剪辑重构、调色统一、字幕与动效包装服务，在现有素材基础上提升完成度，适合内容更新频繁但预算有限的阶段。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">拍摄期间需要品牌方配合哪些事项？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主要是三方面：一是确认脚本与分镜方向；二是协调场地、产品与出镜人员的时间；三是在拍摄现场安排一位可做决策的对接人，以便快速处理临时调整，减少现场等待。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="kicker">Start A Project</span>
+          <h2 id="ctaTitle">把你的下一次拍摄交给 jd京东影业传媒</h2>
+          <p>告诉我们品牌当前的传播目标、可执行的时间窗口与大概预算区间，我们会在一个工作日内回复初步的创意方向与制作排期建议。</p>
+          <div class="cta-actions">
+            <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+            <button class="btn btn-ghost" id="shareTip" type="button">分享给同事</button>
+            <a class="btn btn-ghost" href="#works">再看看案例</a>
+          </div>
+        </div>
+        <ul class="contact-list">
+          <li><b>项目咨询：</b>studio@jd-mediashow.example</li>
+          <li><b>商务合作：</b>+86 010-6688-2026</li>
+          <li><b>制作基地：</b>北京 · 上海 · 成都</li>
+          <li><b>响应时间：</b>工作日 24 小时内</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="mark" aria-hidden="true">JD</span><span>jd京东影业传媒</span></div>
+        <p>专注品牌影视内容制作与传播，提供宣传片、短视频、品牌纪录片、产品视觉与活动影像的全流程服务。</p>
+      </div>
+      <div>
+        <h3>内容服务</h3>
+        <ul>
+          <li><a href="#services">品牌形象宣传片</a></li>
+          <li><a href="#services">社交短视频与切片</a></li>
+          <li><a href="#services">品牌纪录片</a></li>
+          <li><a href="#services">后期剪辑与包装</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul>
+          <li><a href="#works">精选案例</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#voices">客户口碑</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>studio@jd-mediashow.example</li>
+          <li>+86 010-6688-2026</li>
+          <li>北京 · 上海 · 成都</li>
+          <li><a href="#contact">提交项目需求</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 jd京东影业传媒 版权所有</span>
+      <span>影视内容制作 · 品牌影像服务 · 宣传片制作</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "jd京东影业传媒",
+  "alternateName": "jd京东影业传媒",
+  "description": "jd京东影业传媒专注品牌影视内容制作与传播，提供宣传片、短视频、品牌纪录片、活动影像与数字内容分发服务。",
+  "url": "https://www.jd-mediashow.example/",
+  "email": "studio@jd-mediashow.example",
+  "telephone": "+86 010-6688-2026",
+  "areaServed": "CN",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "北京",
+    "addressCountry": "CN"
+  },
+  "sameAs": []
+}
+</script>
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 服务卡片筛选 */
+  var serviceChips = document.querySelectorAll('[data-filter]');
+  var serviceCards = document.querySelectorAll('#serviceGrid .card');
+  serviceChips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      serviceChips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      serviceCards.forEach(function(card){
+        var cat = card.getAttribute('data-cat');
+        card.style.display = (f === 'all' || cat === f) ? '' : 'none';
+      });
+    });
+  });
+
+  /* 作品搜索 + 标签筛选 */
+  var workCards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var workChips = document.querySelectorAll('[data-wfilter]');
+  var searchInput = document.getElementById('workSearch');
+  var note = document.getElementById('resultNote');
+  var empty = document.getElementById('emptyState');
+  var currentTag = 'all';
+
+  function applyWorkFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    workCards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentTag === 'all') || tags.indexOf(currentTag.toLowerCase()) !== -1;
+      var kwOk = !kw || text.indexOf(kw) !== -1 || tags.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    note.textContent = '共 ' + visible + ' 个项目';
+    empty.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  workChips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      workChips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-wfilter');
+      applyWorkFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyWorkFilter);
+  document.getElementById('clearSearch').addEventListener('click', function(){
+    searchInput.value = '';
+    currentTag = 'all';
+    workChips.forEach(function(c){ c.classList.remove('active'); });
+    workChips[0].classList.add('active');
+    applyWorkFilter();
+    showToast('已清除筛选条件');
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var numEl = btn.querySelector('span');
+    var liked = false;
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      liked = !liked;
+      btn.classList.toggle('liked', liked);
+      numEl.textContent = liked ? (base + 1) : base;
+      btn.firstChild.textContent = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已为这条服务点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 / 分享提示 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareTip').addEventListener('click', function(){
+    showToast('已生成分享提示，可将本页链接发送给项目同事');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
